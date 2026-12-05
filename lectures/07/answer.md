@@ -336,11 +336,10 @@ AIから提示されたコマンドについても、そのまま実行するの
 
 ---
 
-## 片付け
+### 片付け
 
-- 片付けの状況：後で行う
-- 予定の時期：基礎課題の確認終了後
-- terraform destroyの最後の行：未確認
-- state用のバケットの削除結果：未確認
+- 片付けの状況：済
+- terraform destroyの最後の行：Destroy complete! Resources: 36 destroyed.
+- state用のバケットの削除結果：バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
 
-AWSリソースの利用終了後は、terraform destroyでアプリケーションのリソースを削除し、その後にstate保存用のS3バケットを削除する。
+terraform destroyの実行後、stateに管理中のリソースが残っていないことを確認した。その後、state保存用のS3バケットを削除した。
